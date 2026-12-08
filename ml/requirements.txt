@@ -1,0 +1,7 @@
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+fastapi>=0.115.0
+uvicorn>=0.32.0
+# Optional advanced model (install separately in dedicated ML worker containers):
+# prophet>=1.1.5
